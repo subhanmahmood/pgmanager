@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(*docker compose*down*-v*)",
+      "Bash(*docker compose*down*--volumes*)",
+      "Bash(*docker-compose*down*-v*)",
+      "Bash(*docker volume rm*)",
+      "Bash(*docker volume prune*)",
+      "Bash(*docker system prune*--volumes*)",
+      "Bash(*pgmanager project delete *)",
+      "Bash(*psql*DROP DATABASE*)",
+      "Bash(*psql*drop database*)",
+      "Bash(*dropdb *)"
+    ]
+  }
+}

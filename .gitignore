@@ -22,3 +22,6 @@ examples/deploy/docker-compose.yml.bak
 web/node_modules/
 web/.vite/
 web/node_modules/.tmp/
+
+# Claude Code personal settings
+.claude/settings.local.json
