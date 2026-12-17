@@ -327,7 +327,7 @@ The most important environment overrides:
 | `PGMANAGER_BOOTSTRAP_TOKEN` | server | Pre-seed initial admin token (skip auto-generation) |
 | `PGMANAGER_DATA_DIR` | server | Where `bootstrap-token.txt` is written |
 
-Full reference in the agent skill ([`.claude/skills/pgmanager/SKILL.md`](.claude/skills/pgmanager/SKILL.md) for client, [`.claude/skills/pgmanager-server/SKILL.md`](.claude/skills/pgmanager-server/SKILL.md) for VPS operations).
+The remaining overrides are read in [`internal/config/config.go`](internal/config/config.go); client-side ones in [`internal/config/client.go`](internal/config/client.go).
 
 ## REST API
 
